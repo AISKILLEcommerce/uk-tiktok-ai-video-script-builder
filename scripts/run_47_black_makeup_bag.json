@@ -1,0 +1,45 @@
+{
+  "product_title": "47件套黑色化妆包",
+  "variants": [
+    {
+      "style_name": "problem-question",
+      "angle": "messy makeup bits -> one bag fixes the routine",
+      "storyboard": "| Time | Shot Type | Action | Camera Movement | On-screen Text | Voiceover |\n|---|---|---|---|---|---|\n| 0.0-1.5s | Close-up | Messy makeup bits scattered on a dressing table / in a bag | Quick handheld push-in | Makeup always everywhere? | If your makeup bits are always all over the place... |\n| 1.5-3.0s | Close-up | Black makeup bag held near camera | Fast cut + slight push-in | This sorts it fast | ...this is such a handy little fix. |\n| 3.0-4.5s | Near shot | Zip opens, items shown neatly inside | Top-down mini slide | Everything in one place | You’ve got everything together in one bag, |\n| 4.5-6.0s | Detail shot | Hand drops it into tote bag | Quick jump cut | Dead easy on the go | so getting ready or heading out feels way easier. |\n| 6.0-7.5s | Mirror near shot | Quick touch-up moment before leaving | Light handheld move | Looks more put together | It just makes everything feel a lot more put together, |\n| 7.5-10.0s | Product hero shot | Bag on clean vanity with soft light | Slow push-in | Proper handy for everyday | and it’s proper handy for everyday. I’ve linked it if you want a look. |",
+      "subtitles": "Makeup always everywhere?\nThis sorts it fast\nEverything in one place\nDead easy on the go\nLooks more put together\nProper handy for everyday",
+      "voiceover": "If your makeup bits are always all over the place, this is such a handy little fix. You’ve got everything together in one bag, so getting ready or heading out feels way easier. It just makes everything feel a lot more put together, and it’s proper handy for everyday. I’ve linked it if you want a look.",
+      "ai_prompts": "镜头1：英国女生卧室梳妆台凌乱摆放口红、刷子、粉饼，真实生活感，近景特写，轻微手持推进，9:16竖屏。\n镜头2：黑色化妆包单手拿到镜头前，近景特写，快速切镜，轻推近，英国家居卧室背景。\n镜头3：俯拍打开黑色化妆包，物品整齐分区，柔和自然光，细节特写。\n镜头4：女生把化妆包放进托特包，体现出门方便，jump cut，近景。\n镜头5：镜前快速整理自己，黑色化妆包放在一旁，状态更利落。\n镜头6：黑色化妆包摆在整洁梳妆台，慢速推近，TikTok UK带货风格。"
+    },
+    {
+      "style_name": "realistic-ugc-demo",
+      "angle": "real user share -> surprisingly useful daily organiser",
+      "storyboard": "| Time | Shot Type | Action | Camera Movement | On-screen Text | Voiceover |\n|---|---|---|---|---|---|\n| 0.0-2.0s | Near shot | Creator holds bag casually in bedroom | Light handheld | Didn’t expect to use this loads | I didn’t expect to use this as much as I do, |\n| 2.0-4.0s | Detail shot | Opens bag and shows sections | Push-in | But it’s actually useful | but it’s become one of those things I keep reaching for. |\n| 4.0-6.0s | Close-up | Quick pick-and-go makeup grab | Jump cut | Everything’s just there | Everything’s just in one place, |\n| 6.0-8.0s | Near shot | Bag dropped into handbag | Handheld follow | So much easier to leave | so leaving the house feels way less faff. |\n| 8.0-10.0s | Product hero | Creator taps bag on vanity | Slow push | Worth a look | Proper handy if you like easy little upgrades. |",
+      "subtitles": "Didn’t expect to use this loads\nBut it’s actually useful\nEverything’s just there\nWay less faff\nWorth a look",
+      "voiceover": "I didn’t expect to use this as much as I do, but it’s become one of those things I keep reaching for. Everything’s just in one place, so leaving the house feels way less faff. Proper handy if you like easy little upgrades.",
+      "ai_prompts": "镜头1：英国年轻女生卧室自然拿着黑色化妆包，真实UGC感，轻手持。\n镜头2：打开化妆包展示内部收纳，近景细节。\n镜头3：顺手拿出常用化妆品，快节奏跳剪。\n镜头4：把包放进手提包，出门前动作自然。\n镜头5：梳妆台产品英雄镜头，柔光，真实生活氛围。"
+    },
+    {
+      "style_name": "lazy-routine",
+      "angle": "low-effort getting-ready routine",
+      "storyboard": "| Time | Shot Type | Action | Camera Movement | On-screen Text | Voiceover |\n|---|---|---|---|---|---|\n| 0.0-1.8s | Close-up | Morning rush, hand searching for makeup | Quick push-in | No faff please | I’m not doing a massive routine every morning, |\n| 1.8-3.6s | Close-up | Black makeup bag appears | Fast cut | This keeps it easy | so this keeps it dead easy. |\n| 3.6-5.4s | Detail shot | Zip open, essentials visible | Top-down slide | All my bits together | All my bits are in one place, |\n| 5.4-7.2s | Near shot | Quick touch-up before leaving | Handheld | Grab and go | I just grab what I need and go. |\n| 7.2-10.0s | Product hero | Bag on vanity, clean setup | Slow push-in | More put together | It makes getting ready feel a lot more put together without doing the most. |",
+      "subtitles": "No faff please\nThis keeps it easy\nAll my bits together\nGrab and go\nMore put together",
+      "voiceover": "I’m not doing a massive routine every morning, so this keeps it dead easy. All my bits are in one place, I just grab what I need and go. It makes getting ready feel a lot more put together without doing the most.",
+      "ai_prompts": "镜头1：早晨出门前，女生手忙脚乱找化妆品，近景。\n镜头2：黑色化妆包出现，快速切镜。\n镜头3：俯拍打开包，常用物品整齐摆放。\n镜头4：女生快速补妆，准备出门。\n镜头5：产品放在整洁梳妆台，简洁高效氛围，9:16竖屏。"
+    },
+    {
+      "style_name": "gift-lifestyle",
+      "angle": "looks sleek, feels sorted, nice little beauty lifestyle upgrade",
+      "storyboard": "| Time | Shot Type | Action | Camera Movement | On-screen Text | Voiceover |\n|---|---|---|---|---|---|\n| 0.0-2.0s | Product beauty shot | Black bag on clean vanity | Slow push-in | Sleek little setup | This is such a sleek little beauty setup, |\n| 2.0-4.0s | Detail shot | Hand opens bag, shows organised contents | Soft top-down move | Everything together | and I love that everything’s just together. |\n| 4.0-6.0s | Near shot | Creator smiles, packs it neatly | Handheld | Looks so sorted | It makes the whole space look more sorted, |\n| 6.0-8.0s | Lifestyle shot | Bag on vanity next to mirror and perfume | Slow pan | Cute but useful | and it’s one of those things that’s actually useful. |\n| 8.0-10.0s | Product hero | Final hero shot with hand touch | Slow push | Lovely little upgrade | Lovely little upgrade if you want your routine to feel more together. |",
+      "subtitles": "Sleek little setup\nEverything together\nLooks so sorted\nCute but useful\nLovely little upgrade",
+      "voiceover": "This is such a sleek little beauty setup, and I love that everything’s just together. It makes the whole space look more sorted, and it’s one of those things that’s actually useful. Lovely little upgrade if you want your routine to feel more together.",
+      "ai_prompts": "镜头1：黑色化妆包放在极简英式梳妆台，柔光，高级但真实。\n镜头2：手打开化妆包展示整齐内容，俯拍细节。\n镜头3：女生微笑整理桌面并把包摆正。\n镜头4：产品放在镜子、香水、化妆品旁，生活方式感。\n镜头5：最终产品英雄镜头，慢推近，轻奢但不棚拍。"
+    },
+    {
+      "style_name": "soft-value-on-the-go",
+      "angle": "travel / daily carry practicality without hard selling",
+      "storyboard": "| Time | Shot Type | Action | Camera Movement | On-screen Text | Voiceover |\n|---|---|---|---|---|---|\n| 0.0-1.8s | Close-up | Open handbag with loose makeup bits | Quick push-in | Bag chaos? | If your bag’s a bit chaotic, |\n| 1.8-3.6s | Close-up | Black makeup bag dropped in neatly | Quick cut | This helps loads | this is proper handy. |\n| 3.6-5.4s | Detail shot | Zip opens, neat organisation | Top-down | Keeps it sorted | It keeps everything sorted, |\n| 5.4-7.2s | Near shot | Fast grab of one item before leaving | Handheld | Easy when you’re out | so it’s easier when you’re out and about. |\n| 7.2-10.0s | Product hero | Bag beside handbag by doorway | Slow push | Good one to keep on hand | Good one to keep on hand if you like things feeling a bit more together. |",
+      "subtitles": "Bag chaos?\nThis helps loads\nKeeps it sorted\nEasy when you’re out\nGood one to keep on hand",
+      "voiceover": "If your bag’s a bit chaotic, this is proper handy. It keeps everything sorted, so it’s easier when you’re out and about. Good one to keep on hand if you like things feeling a bit more together.",
+      "ai_prompts": "镜头1：打开手提包，里面化妆小物凌乱，近景。\n镜头2：黑色化妆包被整齐放入包中，快速切镜。\n镜头3：俯拍打开包，内部整洁收纳。\n镜头4：出门前快速拿取一个化妆品，动作自然。\n镜头5：门口场景，化妆包放在手提包旁边，慢速推近，英国家庭出门氛围。"
+    }
+  ]
+}

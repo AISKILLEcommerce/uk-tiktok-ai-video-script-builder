@@ -1,0 +1,21 @@
+{
+  "product_title": "47件套黑色化妆包",
+  "variants": [
+    {
+      "style_name": "problem-question",
+      "angle": "messy makeup bits -> one bag fixes the routine",
+      "storyboard": "| Time | Shot Type | Action | Camera Movement | On-screen Text | Voiceover |\n|---|---|---|---|---|---|\n| 0-2s | Close-up | Messy makeup items on table | Push-in | Makeup everywhere? | If your makeup bits are always all over the place... |",
+      "subtitles": "Makeup everywhere?\nThis sorts it fast",
+      "voiceover": "If your makeup bits are always all over the place, this is such a handy little fix.",
+      "ai_prompts": "英国女生梳妆台凌乱化妆品，近景，真实生活感，9:16竖屏"
+    },
+    {
+      "style_name": "realistic-ugc-demo",
+      "angle": "real user share",
+      "storyboard": "sample storyboard",
+      "subtitles": "sample subtitles",
+      "voiceover": "sample voiceover",
+      "ai_prompts": "sample prompts"
+    }
+  ]
+}

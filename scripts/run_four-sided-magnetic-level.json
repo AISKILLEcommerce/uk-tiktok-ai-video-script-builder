@@ -1,0 +1,45 @@
+{
+  "product_title": "四面磁吸水平仪",
+  "variants": [
+    {
+      "style_name": "problem-question",
+      "angle": "wonky installs -> fast angle reading and less guesswork",
+      "storyboard": "| Time | Shot Type | Action | Camera Movement | On-screen Text | Voiceover |\n|---|---|---|---|---|---|\n| 0.0-1.8s | Close-up | Slightly crooked shelf or bracket on a wall | Quick handheld push-in | Still ending up wonky? | If your shelves keep ending up wonky... |\n| 1.8-3.6s | Close-up | The digital magnetic level gets slapped onto a metal bracket | Fast cut + push-in | This helps loads | ...this helps loads. |\n| 3.6-5.4s | Detail shot | Screen shows a clear angle reading with zero button visible | Top-down mini slide | Proper easy to read | You can see the angle straight away, |\n| 5.4-7.2s | Near shot | Hand adjusts the bracket while watching the display | Handheld follow | Less guessing about | so there's way less guessing about. |\n| 7.2-10.0s | Hero shot | Product sits on a workbench with tools nearby | Slow push-in | Handy for DIY bits | Proper handy if you're doing bits round the house. |",
+      "subtitles": "Still ending up wonky?\nThis helps loads\nProper easy to read\nLess guessing about\nHandy for DIY bits",
+      "voiceover": "If your shelves keep ending up wonky, this helps loads. You can see the angle straight away, so there's way less guessing about. Proper handy if you're doing bits round the house.",
+      "ai_prompts": "镜头1：英国家庭墙面上一个略微歪斜的置物架或支架，真实家装环境，近景特写，手持快速推进，9:16竖屏，TikTok原生节奏。\n镜头2：一只手把数显四面磁吸水平仪快速吸附到金属支架上，近景特写，动作利落，轻微推近。\n镜头3：俯拍产品屏幕，绿色数字清晰显示角度，ZERO 和 HOLD 按键可见，工业风细节镜头。\n镜头4：英国男生或女生在家中DIY安装支架，用水平仪快速校平，真实UGC操作感。\n镜头5：产品放在工作台上，旁边有五金件和工具，慢推近，突出工具感和实用性。"
+    },
+    {
+      "style_name": "realistic-ugc-demo",
+      "angle": "real user share -> now I reach for it every time",
+      "storyboard": "| Time | Shot Type | Action | Camera Movement | On-screen Text | Voiceover |\n|---|---|---|---|---|---|\n| 0.0-2.0s | Near shot | Creator holds the level in a garage or work corner | Light handheld | Didn't think I'd use this loads | I didn't think I'd use this that much, |\n| 2.0-4.0s | Detail shot | Creator shows the magnetic sides and screen | Soft push-in | Now I reach for it every time | but I reach for it every time now. |\n| 4.0-6.0s | Close-up | Tool sticks onto a metal rail and lights up | Jump cut | Sticks on and reads fast | It sticks on and reads fast, |\n| 6.0-8.0s | Near shot | Creator adjusts a workpiece while checking the number | Handheld follow | Just makes jobs easier | and it just makes jobs easier. |\n| 8.0-10.0s | Hero shot | Product beside drill and screws | Slow push | Proper useful bit of kit | Proper useful bit of kit to keep about. |",
+      "subtitles": "Didn't think I'd use this loads\nNow I reach for it every time\nSticks on and reads fast\nJust makes jobs easier\nProper useful bit of kit",
+      "voiceover": "I didn't think I'd use this that much, but I reach for it every time now. It sticks on and reads fast, and it just makes jobs easier. Proper useful bit of kit to keep about.",
+      "ai_prompts": "镜头1：英国住宅车库或工具角落，创作者手持数显磁吸水平仪，对镜真实分享，轻手持镜头。\n镜头2：近景展示产品四面磁吸结构和数显屏幕，柔和自然光，工业工具质感。\n镜头3：快速把产品吸附在金属轨道或支架上，跳剪节奏，体现便捷。\n镜头4：创作者边看角度显示边调整工件，真实DIY操作，不要棚拍感。\n镜头5：产品和电钻、螺丝一起放在工作台上，慢推近，英国家居工具氛围。"
+    },
+    {
+      "style_name": "lazy-routine",
+      "angle": "no-faff DIY setup for quick jobs",
+      "storyboard": "| Time | Shot Type | Action | Camera Movement | On-screen Text | Voiceover |\n|---|---|---|---|---|---|\n| 0.0-1.8s | Close-up | Quick DIY setup, tools scattered, user in a rush | Fast push-in | No faff please | If you just want to get the job done without all the faff, |\n| 1.8-3.6s | Close-up | Level appears in frame, screen on | Fast cut | This keeps it simple | this keeps it simple. |\n| 3.6-5.4s | Detail shot | User presses zero and sets the tool flat | Top-down shot | Zero it and go | Zero it, stick it on, |\n| 5.4-7.2s | Near shot | User checks the angle and shifts the bracket | Handheld | Check it fast | check it fast, |\n| 7.2-10.0s | Hero shot | Product on toolbox lid | Slow push-in | Sorted | and get on with it. |",
+      "subtitles": "No faff please\nThis keeps it simple\nZero it and go\nCheck it fast\nSorted",
+      "voiceover": "If you just want to get the job done without all the faff, this keeps it simple. Zero it, stick it on, check it fast, and get on with it.",
+      "ai_prompts": "镜头1：英国居家DIY场景，工具稍微散乱摆在台面，准备开工，近景快速推进。\n镜头2：数显磁吸水平仪亮屏出现在画面中，快速切镜，节奏利落。\n镜头3：手指按下 ZERO 键，屏幕归零，俯拍特写，功能展示清晰。\n镜头4：使用水平仪快速校平搁板或金属杆件，单人操作，真实短视频风格。\n镜头5：产品放在工具箱上，慢推近，结尾干净利落，强调 no-faff 工具属性。"
+    },
+    {
+      "style_name": "tool-unbox",
+      "angle": "quick tool unbox -> magnets, zero, hold, ready to use",
+      "storyboard": "| Time | Shot Type | Action | Camera Movement | On-screen Text | Voiceover |\n|---|---|---|---|---|---|\n| 0.0-2.0s | Product shot | Product laid out neatly on a workbench | Slow push-in | New DIY find | New little DIY find. |\n| 2.0-4.0s | Detail shot | Show magnetic sides and body shape | Macro slide | Magnets on all sides | Magnets on all sides, |\n| 4.0-6.0s | Detail shot | Show zero and hold buttons close-up | Quick top-down | Zero + hold | zero and hold on the front, |\n| 6.0-8.0s | Near shot | Tool used instantly on a metal bracket | Handheld | Easy to use straight away | and it's easy to use straight away. |\n| 8.0-10.0s | Hero shot | Product close-up with display lit | Slow push | Good one to keep in the kit | Good one to keep in the kit. |",
+      "subtitles": "New DIY find\nMagnets on all sides\nZero + hold\nEasy to use straight away\nGood one to keep in the kit",
+      "voiceover": "New little DIY find. Magnets on all sides, zero and hold on the front, and it's easy to use straight away. Good one to keep in the kit.",
+      "ai_prompts": "镜头1：工作台上摆放数显磁吸水平仪，像开箱发现新工具，近景产品英雄镜头。\n镜头2：微距展示四面磁吸金属边，工业质感强，缓慢滑动镜头。\n镜头3：近景展示屏幕和 ZERO、HOLD 按键，俯拍功能说明感。\n镜头4：用户立即把工具吸附到金属支架上开始使用，动作真实利落。\n镜头5：屏幕角度数字清晰显示，产品近景慢推，结尾像工具箱常备。"
+    },
+    {
+      "style_name": "light-tutorial",
+      "angle": "quick how-to: zero, stick, read, adjust",
+      "storyboard": "| Time | Shot Type | Action | Camera Movement | On-screen Text | Voiceover |\n|---|---|---|---|---|---|\n| 0.0-2.0s | Close-up | Tool held in hand, screen visible | Soft push-in | Quick way to use it | Quick way to use this. |\n| 2.0-4.0s | Detail shot | Place it flat and press zero | Top-down | Set zero first | Set your zero first, |\n| 4.0-6.0s | Detail shot | Attach it to metal surface with magnet | Quick cut | Stick it on | stick it on, |\n| 6.0-8.0s | Near shot | Read angle and adjust position | Handheld follow | Read + adjust | read the angle, then adjust. |\n| 8.0-10.0s | Hero shot | Finished straight install shot | Slow push | Makes lining things up easier | Makes lining things up a lot easier. |",
+      "subtitles": "Quick way to use it\nSet zero first\nStick it on\nRead + adjust\nMakes lining things up easier",
+      "voiceover": "Quick way to use this. Set your zero first, stick it on, read the angle, then adjust. Makes lining things up a lot easier.",
+      "ai_prompts": "镜头1：手持数显磁吸水平仪，屏幕亮起，近景特写，像短教程开场，9:16竖屏。\n镜头2：把工具平放在基准面上，手按 ZERO 键，俯拍清晰展示操作步骤。\n镜头3：利用磁吸把工具吸附在金属表面，快速切镜，演示上手简单。\n镜头4：看着角度数值微调支架或板材，真实DIY教学感，不夸张。\n镜头5：完成后的平直安装画面，产品在前景，慢推近，强调“校平更轻松”。"
+    }
+  ]
+}

@@ -1,0 +1,757 @@
+{
+  "product_title": "47-Piece Black Makeup Brush Set with Tweed Bag",
+  "category": "beauty-organiser",
+  "generated_at": "2026-04-20T15:33:18.833010",
+  "variants": [
+    {
+      "style_name": "birthday-treat",
+      "style_description": "boring birthday gift ideas -> standout beauty gift",
+      "angle": "boring birthday gift ideas -> standout beauty gift",
+      "subtitles": "Stuck on birthday gifts?\nThis one always works\n47 pieces inside\nLooks way more than it costs\nThey'll proper love it",
+      "voiceover": "Stuck on birthday gifts? This one always works. 47 pieces inside, it looks way more than it costs, and they'll proper love it.",
+      "shots": [
+        {
+          "time": "0.0-2.0s",
+          "shot_type": "Close-up",
+          "action": "Shot 1 action",
+          "camera_movement": "Quick push-in",
+          "on_screen_text": "Stuck on birthday gifts?",
+          "voiceover": "Stuck on birthday gifts?"
+        },
+        {
+          "time": "2.0-4.0s",
+          "shot_type": "Close-up",
+          "action": "Shot 2 action",
+          "camera_movement": "Fast cut",
+          "on_screen_text": "This one always works",
+          "voiceover": "This one always works"
+        },
+        {
+          "time": "4.0-6.0s",
+          "shot_type": "Detail shot",
+          "action": "Shot 3 action",
+          "camera_movement": "Top-down slide",
+          "on_screen_text": "47 pieces inside",
+          "voiceover": "47 pieces inside"
+        },
+        {
+          "time": "6.0-8.0s",
+          "shot_type": "Near shot",
+          "action": "Shot 4 action",
+          "camera_movement": "Handheld",
+          "on_screen_text": "Looks way more than it costs",
+          "voiceover": "Looks way more than it costs"
+        },
+        {
+          "time": "8.0-10.0s",
+          "shot_type": "Hero shot",
+          "action": "Shot 5 action",
+          "camera_movement": "Slow push-in",
+          "on_screen_text": "They'll proper love it",
+          "voiceover": "They'll proper love it"
+        }
+      ],
+      "ai_prompts": "镜头1：英国女生对着手机屏幕犯愁选礼物，表情纠结，近景特写。\n\n镜头2：47件套黑色化妆刷套装（粗花呢包）作为礼物出现在画面中，快速切镜。\n\n镜头3：俯拍打开粗花呢包，47件刷具整齐排列，像拆礼物的惊喜感。\n\n镜头4：手拿起套装展示粗花呢纹理和玫瑰金手柄，光线下质感好。\n\n镜头5：套装放在礼物袋旁边，慢推近，送礼仪式感。"
+    },
+    {
+      "style_name": "content-creator-kit",
+      "style_description": "messy filming setup -> clean creator vanity with full brush set",
+      "angle": "messy filming setup -> clean creator vanity with full brush set",
+      "subtitles": "Filming makeup content?\nThis set sorts the background\nEverything matches on camera\nLooks proper put together\nContent just got easier",
+      "voiceover": "If you're filming makeup content, this set sorts the background. Everything matches on camera, it looks proper put together, and content just got easier.",
+      "shots": [
+        {
+          "time": "0.0-2.0s",
+          "shot_type": "Close-up",
+          "action": "Shot 1 action",
+          "camera_movement": "Quick push-in",
+          "on_screen_text": "Filming makeup content?",
+          "voiceover": "Filming makeup content?"
+        },
+        {
+          "time": "2.0-4.0s",
+          "shot_type": "Close-up",
+          "action": "Shot 2 action",
+          "camera_movement": "Fast cut",
+          "on_screen_text": "This set sorts the background",
+          "voiceover": "This set sorts the background"
+        },
+        {
+          "time": "4.0-6.0s",
+          "shot_type": "Detail shot",
+          "action": "Shot 3 action",
+          "camera_movement": "Top-down slide",
+          "on_screen_text": "Everything matches on camera",
+          "voiceover": "Everything matches on camera"
+        },
+        {
+          "time": "6.0-8.0s",
+          "shot_type": "Near shot",
+          "action": "Shot 4 action",
+          "camera_movement": "Handheld",
+          "on_screen_text": "Looks proper put together",
+          "voiceover": "Looks proper put together"
+        },
+        {
+          "time": "8.0-10.0s",
+          "shot_type": "Hero shot",
+          "action": "Shot 5 action",
+          "camera_movement": "Slow push-in",
+          "on_screen_text": "Content just got easier",
+          "voiceover": "Content just got easier"
+        }
+      ],
+      "ai_prompts": "镜头1：英国女生准备拍美妆视频，梳妆台背景杂乱不上镜，近景。\n\n镜头2：47件套黑色化妆刷套装（粗花呢包）摆上梳妆台，画面立刻整洁，快速切镜。\n\n镜头3：俯拍刷具整齐排列在粗花呢包旁，像美妆博主的布景，细节镜头。\n\n镜头4：手机镜头视角拍摄梳妆台，套装在画面中很上镜。\n\n镜头5：女生对着镜头微笑，套装作为背景，慢推近，创作者氛围。"
+    },
+    {
+      "style_name": "christmas-sorted",
+      "style_description": "last-minute Christmas panic -> sorted gift with wow factor",
+      "angle": "last-minute Christmas panic -> sorted gift with wow factor",
+      "subtitles": "Christmas shopping sorted\nOne gift, 47 pieces\nLooks well impressive\nNo more last-minute panic\nProper crowd-pleaser",
+      "voiceover": "Christmas shopping sorted. One gift, 47 pieces, and it looks well impressive. No more last-minute panic, it's a proper crowd-pleaser.",
+      "shots": [
+        {
+          "time": "0.0-2.0s",
+          "shot_type": "Close-up",
+          "action": "Shot 1 action",
+          "camera_movement": "Quick push-in",
+          "on_screen_text": "Christmas shopping sorted",
+          "voiceover": "Christmas shopping sorted"
+        },
+        {
+          "time": "2.0-4.0s",
+          "shot_type": "Close-up",
+          "action": "Shot 2 action",
+          "camera_movement": "Fast cut",
+          "on_screen_text": "One gift, 47 pieces",
+          "voiceover": "One gift, 47 pieces"
+        },
+        {
+          "time": "4.0-6.0s",
+          "shot_type": "Detail shot",
+          "action": "Shot 3 action",
+          "camera_movement": "Top-down slide",
+          "on_screen_text": "Looks well impressive",
+          "voiceover": "Looks well impressive"
+        },
+        {
+          "time": "6.0-8.0s",
+          "shot_type": "Near shot",
+          "action": "Shot 4 action",
+          "camera_movement": "Handheld",
+          "on_screen_text": "No more last-minute panic",
+          "voiceover": "No more last-minute panic"
+        },
+        {
+          "time": "8.0-10.0s",
+          "shot_type": "Hero shot",
+          "action": "Shot 5 action",
+          "camera_movement": "Slow push-in",
+          "on_screen_text": "Proper crowd-pleaser",
+          "voiceover": "Proper crowd-pleaser"
+        }
+      ],
+      "ai_prompts": "镜头1：英国节日氛围，女生焦虑地看着购物清单，近景特写。\n\n镜头2：47件套黑色化妆刷套装（粗花呢包）出现在圣诞包装纸旁，快速切镜。\n\n镜头3：俯拍打开套装，47件刷具在节日灯光下展示，视觉丰富。\n\n镜头4：手将套装放入礼物盒，动作优雅，节日氛围。\n\n镜头5：包装好的套装放在圣诞树下，慢推近，节日送礼感。"
+    },
+    {
+      "style_name": "post-declutter",
+      "style_description": "just decluttered old brushes -> fresh start with matching set",
+      "angle": "just decluttered old brushes -> fresh start with matching set",
+      "subtitles": "Just chucked the old ones\nFresh start needed\nEverything new and matching\nFeels like a reset\nProper satisfying",
+      "voiceover": "Just chucked the old ones, needed a fresh start. Everything's new and matching, it feels like a reset, and it's proper satisfying.",
+      "shots": [
+        {
+          "time": "0.0-2.0s",
+          "shot_type": "Close-up",
+          "action": "Shot 1 action",
+          "camera_movement": "Quick push-in",
+          "on_screen_text": "Just chucked the old ones",
+          "voiceover": "Just chucked the old ones"
+        },
+        {
+          "time": "2.0-4.0s",
+          "shot_type": "Close-up",
+          "action": "Shot 2 action",
+          "camera_movement": "Fast cut",
+          "on_screen_text": "Fresh start needed",
+          "voiceover": "Fresh start needed"
+        },
+        {
+          "time": "4.0-6.0s",
+          "shot_type": "Detail shot",
+          "action": "Shot 3 action",
+          "camera_movement": "Top-down slide",
+          "on_screen_text": "Everything new and matching",
+          "voiceover": "Everything new and matching"
+        },
+        {
+          "time": "6.0-8.0s",
+          "shot_type": "Near shot",
+          "action": "Shot 4 action",
+          "camera_movement": "Handheld",
+          "on_screen_text": "Feels like a reset",
+          "voiceover": "Feels like a reset"
+        },
+        {
+          "time": "8.0-10.0s",
+          "shot_type": "Hero shot",
+          "action": "Shot 5 action",
+          "camera_movement": "Slow push-in",
+          "on_screen_text": "Proper satisfying",
+          "voiceover": "Proper satisfying"
+        }
+      ],
+      "ai_prompts": "镜头1：英国女生把旧的破损化妆刷扔进垃圾桶，近景特写。\n\n镜头2：空空的梳妆台上，47件套黑色化妆刷套装（粗花呢包）进入画面，快速切镜。\n\n镜头3：俯拍打开全新套装，刷具崭新整齐，焕然一新的感觉。\n\n镜头4：手拿起新刷具触摸刷毛，感受柔软质感。\n\n镜头5：全新套装摆在整洁梳妆台，慢推近，重新开始的满足感。"
+    },
+    {
+      "style_name": "moving-house",
+      "style_description": "packing chaos -> one bag holds all brushes for the move",
+      "angle": "packing chaos -> one bag holds all brushes for the move",
+      "subtitles": "Moving house soon?\nAll brushes in one bag\nNothing gets lost\nUnpacked in seconds\nOne less thing to stress",
+      "voiceover": "Moving house soon? All brushes fit in one bag, nothing gets lost, unpacked in seconds, and it's one less thing to stress about.",
+      "shots": [
+        {
+          "time": "0.0-2.0s",
+          "shot_type": "Close-up",
+          "action": "Shot 1 action",
+          "camera_movement": "Quick push-in",
+          "on_screen_text": "Moving house soon?",
+          "voiceover": "Moving house soon?"
+        },
+        {
+          "time": "2.0-4.0s",
+          "shot_type": "Close-up",
+          "action": "Shot 2 action",
+          "camera_movement": "Fast cut",
+          "on_screen_text": "All brushes in one bag",
+          "voiceover": "All brushes in one bag"
+        },
+        {
+          "time": "4.0-6.0s",
+          "shot_type": "Detail shot",
+          "action": "Shot 3 action",
+          "camera_movement": "Top-down slide",
+          "on_screen_text": "Nothing gets lost",
+          "voiceover": "Nothing gets lost"
+        },
+        {
+          "time": "6.0-8.0s",
+          "shot_type": "Near shot",
+          "action": "Shot 4 action",
+          "camera_movement": "Handheld",
+          "on_screen_text": "Unpacked in seconds",
+          "voiceover": "Unpacked in seconds"
+        },
+        {
+          "time": "8.0-10.0s",
+          "shot_type": "Hero shot",
+          "action": "Shot 5 action",
+          "camera_movement": "Slow push-in",
+          "on_screen_text": "One less thing to stress",
+          "voiceover": "One less thing to stress"
+        }
+      ],
+      "ai_prompts": "镜头1：搬家纸箱堆叠，女生担心化妆工具散落丢失，近景。\n\n镜头2：47件套全部收进粗花呢包，拉链拉上，快速切镜。\n\n镜头3：粗花呢包放进搬家箱，体积小巧不占空间，俯拍。\n\n镜头4：新家梳妆台上打开粗花呢包，刷具完好无损。\n\n镜头5：新家整洁梳妆台，套装摆放好，慢推近，安顿感。"
+    },
+    {
+      "style_name": "soft-bristle-feel",
+      "style_description": "scratchy cheap brushes -> soft premium bristles on skin",
+      "angle": "scratchy cheap brushes -> soft premium bristles on skin",
+      "subtitles": "Soft bristles though\nNo more scratchy brushes\nFeels lovely on skin\nProper gentle application\nSkin says thank you",
+      "voiceover": "Soft bristles though. No more scratchy brushes, it feels lovely on skin, proper gentle application, and your skin says thank you.",
+      "shots": [
+        {
+          "time": "0.0-2.0s",
+          "shot_type": "Close-up",
+          "action": "Shot 1 action",
+          "camera_movement": "Quick push-in",
+          "on_screen_text": "Soft bristles though",
+          "voiceover": "Soft bristles though"
+        },
+        {
+          "time": "2.0-4.0s",
+          "shot_type": "Close-up",
+          "action": "Shot 2 action",
+          "camera_movement": "Fast cut",
+          "on_screen_text": "No more scratchy brushes",
+          "voiceover": "No more scratchy brushes"
+        },
+        {
+          "time": "4.0-6.0s",
+          "shot_type": "Detail shot",
+          "action": "Shot 3 action",
+          "camera_movement": "Top-down slide",
+          "on_screen_text": "Feels lovely on skin",
+          "voiceover": "Feels lovely on skin"
+        },
+        {
+          "time": "6.0-8.0s",
+          "shot_type": "Near shot",
+          "action": "Shot 4 action",
+          "camera_movement": "Handheld",
+          "on_screen_text": "Proper gentle application",
+          "voiceover": "Proper gentle application"
+        },
+        {
+          "time": "8.0-10.0s",
+          "shot_type": "Hero shot",
+          "action": "Shot 5 action",
+          "camera_movement": "Slow push-in",
+          "on_screen_text": "Skin says thank you",
+          "voiceover": "Skin says thank you"
+        }
+      ],
+      "ai_prompts": "镜头1：英国女生用旧刷具上妆，微微皱眉感觉刺痛，近景特写。\n\n镜头2：手拿起47件套中的粉底刷，刷毛柔软蓬松，快速切镜。\n\n镜头3：微距拍摄刷毛细节，柔软纤维在光线下闪烁。\n\n镜头4：刷具轻触脸颊，动作温柔，女生表情舒适放松。\n\n镜头5：多支柔软刷具排列展示，慢推近，触感高级。"
+    },
+    {
+      "style_name": "gold-zip-detail",
+      "style_description": "plain boring case -> elegant gold zip tweed case",
+      "angle": "plain boring case -> elegant gold zip tweed case",
+      "subtitles": "The gold zip detail\nLooks well posh\nNot your average case\nFeels a bit luxe\nLovely little touch",
+      "voiceover": "The gold zip detail though. It looks well posh, not your average case, feels a bit luxe, and it's a lovely little touch.",
+      "shots": [
+        {
+          "time": "0.0-2.0s",
+          "shot_type": "Close-up",
+          "action": "Shot 1 action",
+          "camera_movement": "Quick push-in",
+          "on_screen_text": "The gold zip detail",
+          "voiceover": "The gold zip detail"
+        },
+        {
+          "time": "2.0-4.0s",
+          "shot_type": "Close-up",
+          "action": "Shot 2 action",
+          "camera_movement": "Fast cut",
+          "on_screen_text": "Looks well posh",
+          "voiceover": "Looks well posh"
+        },
+        {
+          "time": "4.0-6.0s",
+          "shot_type": "Detail shot",
+          "action": "Shot 3 action",
+          "camera_movement": "Top-down slide",
+          "on_screen_text": "Not your average case",
+          "voiceover": "Not your average case"
+        },
+        {
+          "time": "6.0-8.0s",
+          "shot_type": "Near shot",
+          "action": "Shot 4 action",
+          "camera_movement": "Handheld",
+          "on_screen_text": "Feels a bit luxe",
+          "voiceover": "Feels a bit luxe"
+        },
+        {
+          "time": "8.0-10.0s",
+          "shot_type": "Hero shot",
+          "action": "Shot 5 action",
+          "camera_movement": "Slow push-in",
+          "on_screen_text": "Lovely little touch",
+          "voiceover": "Lovely little touch"
+        }
+      ],
+      "ai_prompts": "镜头1：普通塑料化妆包特写，廉价感明显。\n\n镜头2：粗花呢包金色拉链特写，质感对比强烈，快速切镜。\n\n镜头3：微距拍摄金色双拉链头，手指轻拉拉链，金属光泽。\n\n镜头4：粗花呢纹理与金色拉链同框，俯拍细节。\n\n镜头5：整个粗花呢包在柔光下展示，慢推近，精致高级感。"
+    },
+    {
+      "style_name": "eye-brush-range",
+      "style_description": "one eyeshadow brush for everything -> dedicated eye brushes for each step",
+      "angle": "one eyeshadow brush for everything -> dedicated eye brushes for each step",
+      "subtitles": "Using one brush for eyes?\nThis has proper eye brushes\nBlending brush, liner brush, all of it\nEyes look way better\nProper game changer",
+      "voiceover": "Using one brush for eyes? This has proper eye brushes. Blending brush, liner brush, all of it. Eyes look way better, it's a proper game changer.",
+      "shots": [
+        {
+          "time": "0.0-2.0s",
+          "shot_type": "Close-up",
+          "action": "Shot 1 action",
+          "camera_movement": "Quick push-in",
+          "on_screen_text": "Using one brush for eyes?",
+          "voiceover": "Using one brush for eyes?"
+        },
+        {
+          "time": "2.0-4.0s",
+          "shot_type": "Close-up",
+          "action": "Shot 2 action",
+          "camera_movement": "Fast cut",
+          "on_screen_text": "This has proper eye brushes",
+          "voiceover": "This has proper eye brushes"
+        },
+        {
+          "time": "4.0-6.0s",
+          "shot_type": "Detail shot",
+          "action": "Shot 3 action",
+          "camera_movement": "Top-down slide",
+          "on_screen_text": "Blending brush, liner brush, all of it",
+          "voiceover": "Blending brush, liner brush, all of it"
+        },
+        {
+          "time": "6.0-8.0s",
+          "shot_type": "Near shot",
+          "action": "Shot 4 action",
+          "camera_movement": "Handheld",
+          "on_screen_text": "Eyes look way better",
+          "voiceover": "Eyes look way better"
+        },
+        {
+          "time": "8.0-10.0s",
+          "shot_type": "Hero shot",
+          "action": "Shot 5 action",
+          "camera_movement": "Slow push-in",
+          "on_screen_text": "Proper game changer",
+          "voiceover": "Proper game changer"
+        }
+      ],
+      "ai_prompts": "镜头1：英国女生用一支刷具涂眼影，效果不均匀，近景特写。\n\n镜头2：47件套中的眼部刷具系列展示，多支不同功能，快速切镜。\n\n镜头3：俯拍排列晕染刷、眼线刷、眉刷、细节刷，功能标注。\n\n镜头4：手依次用不同眼部刷具上妆，效果精细。\n\n镜头5：完整眼部刷具系列与粗花呢包同框，慢推近，专业眼妆感。"
+    },
+    {
+      "style_name": "tiktok-made-me",
+      "style_description": "scrolling TikTok -> TikTok made me buy it moment",
+      "angle": "scrolling TikTok -> TikTok made me buy it moment",
+      "subtitles": "TikTok made me get this\n47 pieces for real\nThe tweed bag sold me\nActually worth the hype\nNo regrets at all",
+      "voiceover": "TikTok made me get this. 47 pieces for real, the tweed bag sold me, it's actually worth the hype, and no regrets at all.",
+      "shots": [
+        {
+          "time": "0.0-2.0s",
+          "shot_type": "Close-up",
+          "action": "Shot 1 action",
+          "camera_movement": "Quick push-in",
+          "on_screen_text": "TikTok made me get this",
+          "voiceover": "TikTok made me get this"
+        },
+        {
+          "time": "2.0-4.0s",
+          "shot_type": "Close-up",
+          "action": "Shot 2 action",
+          "camera_movement": "Fast cut",
+          "on_screen_text": "47 pieces for real",
+          "voiceover": "47 pieces for real"
+        },
+        {
+          "time": "4.0-6.0s",
+          "shot_type": "Detail shot",
+          "action": "Shot 3 action",
+          "camera_movement": "Top-down slide",
+          "on_screen_text": "The tweed bag sold me",
+          "voiceover": "The tweed bag sold me"
+        },
+        {
+          "time": "6.0-8.0s",
+          "shot_type": "Near shot",
+          "action": "Shot 4 action",
+          "camera_movement": "Handheld",
+          "on_screen_text": "Actually worth the hype",
+          "voiceover": "Actually worth the hype"
+        },
+        {
+          "time": "8.0-10.0s",
+          "shot_type": "Hero shot",
+          "action": "Shot 5 action",
+          "camera_movement": "Slow push-in",
+          "on_screen_text": "No regrets at all",
+          "voiceover": "No regrets at all"
+        }
+      ],
+      "ai_prompts": "镜头1：英国女生刷TikTok，看到推荐视频，眼睛一亮，近景。\n\n镜头2：快递到手，打开包裹露出47件套黑色化妆刷套装（粗花呢包），快速切镜。\n\n镜头3：俯拍开箱，47件刷具从包中取出排列，开箱惊喜感。\n\n镜头4：手拿起粗花呢包展示，表情满意，真实UGC感。\n\n镜头5：套装摆在梳妆台，女生对镜头竖大拇指，慢推近。"
+    },
+    {
+      "style_name": "powder-blush-contour",
+      "style_description": "wrong brush for powder -> right brush for every face step",
+      "angle": "wrong brush for powder -> right brush for every face step",
+      "subtitles": "Right brush makes a difference\nPowder, blush, contour sorted\nEach one does its job\nMakeup sits way better\nProper noticeable difference",
+      "voiceover": "Right brush makes a difference. Powder, blush, contour all sorted, each one does its job, makeup sits way better, and it's a proper noticeable difference.",
+      "shots": [
+        {
+          "time": "0.0-2.0s",
+          "shot_type": "Close-up",
+          "action": "Shot 1 action",
+          "camera_movement": "Quick push-in",
+          "on_screen_text": "Right brush makes a difference",
+          "voiceover": "Right brush makes a difference"
+        },
+        {
+          "time": "2.0-4.0s",
+          "shot_type": "Close-up",
+          "action": "Shot 2 action",
+          "camera_movement": "Fast cut",
+          "on_screen_text": "Powder, blush, contour sorted",
+          "voiceover": "Powder, blush, contour sorted"
+        },
+        {
+          "time": "4.0-6.0s",
+          "shot_type": "Detail shot",
+          "action": "Shot 3 action",
+          "camera_movement": "Top-down slide",
+          "on_screen_text": "Each one does its job",
+          "voiceover": "Each one does its job"
+        },
+        {
+          "time": "6.0-8.0s",
+          "shot_type": "Near shot",
+          "action": "Shot 4 action",
+          "camera_movement": "Handheld",
+          "on_screen_text": "Makeup sits way better",
+          "voiceover": "Makeup sits way better"
+        },
+        {
+          "time": "8.0-10.0s",
+          "shot_type": "Hero shot",
+          "action": "Shot 5 action",
+          "camera_movement": "Slow push-in",
+          "on_screen_text": "Proper noticeable difference",
+          "voiceover": "Proper noticeable difference"
+        }
+      ],
+      "ai_prompts": "镜头1：英国女生用不合适的刷具上粉底，粉感不均匀，近景。\n\n镜头2：47件套中的大号散粉刷、腮红刷、修容刷展示，快速切镜。\n\n镜头3：俯拍三支面部刷具排列，尺寸从大到小，功能清晰。\n\n镜头4：手用正确的刷具上妆，粉底服帖自然，效果对比。\n\n镜头5：面部刷具系列与粗花呢包同框，慢推近，专业底妆感。"
+    },
+    {
+      "style_name": "date-night-ready",
+      "style_description": "scrambling before a date -> calm confident prep with full set",
+      "angle": "scrambling before a date -> calm confident prep with full set",
+      "subtitles": "Date night prep sorted\nEverything right there\nNo scrambling around\nFeeling proper confident\nReady in minutes",
+      "voiceover": "Date night prep sorted. Everything's right there, no scrambling around, feeling proper confident, and ready in minutes.",
+      "shots": [
+        {
+          "time": "0.0-2.0s",
+          "shot_type": "Close-up",
+          "action": "Shot 1 action",
+          "camera_movement": "Quick push-in",
+          "on_screen_text": "Date night prep sorted",
+          "voiceover": "Date night prep sorted"
+        },
+        {
+          "time": "2.0-4.0s",
+          "shot_type": "Close-up",
+          "action": "Shot 2 action",
+          "camera_movement": "Fast cut",
+          "on_screen_text": "Everything right there",
+          "voiceover": "Everything right there"
+        },
+        {
+          "time": "4.0-6.0s",
+          "shot_type": "Detail shot",
+          "action": "Shot 3 action",
+          "camera_movement": "Top-down slide",
+          "on_screen_text": "No scrambling around",
+          "voiceover": "No scrambling around"
+        },
+        {
+          "time": "6.0-8.0s",
+          "shot_type": "Near shot",
+          "action": "Shot 4 action",
+          "camera_movement": "Handheld",
+          "on_screen_text": "Feeling proper confident",
+          "voiceover": "Feeling proper confident"
+        },
+        {
+          "time": "8.0-10.0s",
+          "shot_type": "Hero shot",
+          "action": "Shot 5 action",
+          "camera_movement": "Slow push-in",
+          "on_screen_text": "Ready in minutes",
+          "voiceover": "Ready in minutes"
+        }
+      ],
+      "ai_prompts": "镜头1：英国女生约会前慌张找化妆工具，表情焦急，近景。\n\n镜头2：打开47件套粗花呢包，所有工具一目了然，快速切镜。\n\n镜头3：俯拍刷具整齐排列，手快速选取需要的刷具。\n\n镜头4：女生从容上妆，动作自信优雅，镜前特写。\n\n镜头5：女生满意微笑看镜子，套装在旁边，慢推近，自信约会感。"
+    },
+    {
+      "style_name": "replace-old-set",
+      "style_description": "worn-out old brush set -> brand new upgrade",
+      "angle": "worn-out old brush set -> brand new upgrade",
+      "subtitles": "Old set looking rough?\nTime for an upgrade\n47 fresh brushes\nFeels brand new again\nShould've done this sooner",
+      "voiceover": "Old set looking rough? Time for an upgrade. 47 fresh brushes, it feels brand new again, and honestly should've done this sooner.",
+      "shots": [
+        {
+          "time": "0.0-2.0s",
+          "shot_type": "Close-up",
+          "action": "Shot 1 action",
+          "camera_movement": "Quick push-in",
+          "on_screen_text": "Old set looking rough?",
+          "voiceover": "Old set looking rough?"
+        },
+        {
+          "time": "2.0-4.0s",
+          "shot_type": "Close-up",
+          "action": "Shot 2 action",
+          "camera_movement": "Fast cut",
+          "on_screen_text": "Time for an upgrade",
+          "voiceover": "Time for an upgrade"
+        },
+        {
+          "time": "4.0-6.0s",
+          "shot_type": "Detail shot",
+          "action": "Shot 3 action",
+          "camera_movement": "Top-down slide",
+          "on_screen_text": "47 fresh brushes",
+          "voiceover": "47 fresh brushes"
+        },
+        {
+          "time": "6.0-8.0s",
+          "shot_type": "Near shot",
+          "action": "Shot 4 action",
+          "camera_movement": "Handheld",
+          "on_screen_text": "Feels brand new again",
+          "voiceover": "Feels brand new again"
+        },
+        {
+          "time": "8.0-10.0s",
+          "shot_type": "Hero shot",
+          "action": "Shot 5 action",
+          "camera_movement": "Slow push-in",
+          "on_screen_text": "Should've done this sooner",
+          "voiceover": "Should've done this sooner"
+        }
+      ],
+      "ai_prompts": "镜头1：旧化妆刷掉毛、变形，近景特写，略显破旧。\n\n镜头2：全新47件套黑色化妆刷套装（粗花呢包）进入画面，新旧对比，快速切镜。\n\n镜头3：俯拍新刷具刷毛饱满整齐，与旧刷具对比明显。\n\n镜头4：手拿起新刷具感受刷毛弹性，表情满意。\n\n镜头5：全新套装替代旧刷具摆在梳妆台，慢推近，焕新感。"
+    },
+    {
+      "style_name": "bridesmaid-prep",
+      "style_description": "group getting ready chaos -> organised bridesmaid prep",
+      "angle": "group getting ready chaos -> organised bridesmaid prep",
+      "subtitles": "Bridesmaid prep sorted\nEveryone can use it\n47 pieces goes round\nNo fighting over brushes\nGroup ready, no stress",
+      "voiceover": "Bridesmaid prep sorted. Everyone can use it, 47 pieces goes round, no fighting over brushes, and the group's ready with no stress.",
+      "shots": [
+        {
+          "time": "0.0-2.0s",
+          "shot_type": "Close-up",
+          "action": "Shot 1 action",
+          "camera_movement": "Quick push-in",
+          "on_screen_text": "Bridesmaid prep sorted",
+          "voiceover": "Bridesmaid prep sorted"
+        },
+        {
+          "time": "2.0-4.0s",
+          "shot_type": "Close-up",
+          "action": "Shot 2 action",
+          "camera_movement": "Fast cut",
+          "on_screen_text": "Everyone can use it",
+          "voiceover": "Everyone can use it"
+        },
+        {
+          "time": "4.0-6.0s",
+          "shot_type": "Detail shot",
+          "action": "Shot 3 action",
+          "camera_movement": "Top-down slide",
+          "on_screen_text": "47 pieces goes round",
+          "voiceover": "47 pieces goes round"
+        },
+        {
+          "time": "6.0-8.0s",
+          "shot_type": "Near shot",
+          "action": "Shot 4 action",
+          "camera_movement": "Handheld",
+          "on_screen_text": "No fighting over brushes",
+          "voiceover": "No fighting over brushes"
+        },
+        {
+          "time": "8.0-10.0s",
+          "shot_type": "Hero shot",
+          "action": "Shot 5 action",
+          "camera_movement": "Slow push-in",
+          "on_screen_text": "Group ready, no stress",
+          "voiceover": "Group ready, no stress"
+        }
+      ],
+      "ai_prompts": "镜头1：几个英国女生挤在一起准备化妆，工具不够用，近景。\n\n镜头2：47件套黑色化妆刷套装（粗花呢包）打开，刷具充足，快速切镜。\n\n镜头3：俯拍多支刷具分给不同人使用，数量充裕。\n\n镜头4：女生们各自拿着刷具开心化妆，氛围轻松。\n\n镜头5：套装与伴娘礼服同框，慢推近，闺蜜准备氛围。"
+    },
+    {
+      "style_name": "asmr-unboxing",
+      "style_description": "plain scroll-past content -> satisfying ASMR unboxing that stops the scroll",
+      "angle": "plain scroll-past content -> satisfying ASMR unboxing that stops the scroll",
+      "subtitles": "The sound of this zip\nSo satisfying to open\nLook at all of these\nEvery brush lined up\nCould watch this all day",
+      "voiceover": "The sound of this zip though. So satisfying to open, look at all of these, every brush lined up, and honestly could watch this all day.",
+      "shots": [
+        {
+          "time": "0.0-2.0s",
+          "shot_type": "Close-up",
+          "action": "Shot 1 action",
+          "camera_movement": "Quick push-in",
+          "on_screen_text": "The sound of this zip",
+          "voiceover": "The sound of this zip"
+        },
+        {
+          "time": "2.0-4.0s",
+          "shot_type": "Close-up",
+          "action": "Shot 2 action",
+          "camera_movement": "Fast cut",
+          "on_screen_text": "So satisfying to open",
+          "voiceover": "So satisfying to open"
+        },
+        {
+          "time": "4.0-6.0s",
+          "shot_type": "Detail shot",
+          "action": "Shot 3 action",
+          "camera_movement": "Top-down slide",
+          "on_screen_text": "Look at all of these",
+          "voiceover": "Look at all of these"
+        },
+        {
+          "time": "6.0-8.0s",
+          "shot_type": "Near shot",
+          "action": "Shot 4 action",
+          "camera_movement": "Handheld",
+          "on_screen_text": "Every brush lined up",
+          "voiceover": "Every brush lined up"
+        },
+        {
+          "time": "8.0-10.0s",
+          "shot_type": "Hero shot",
+          "action": "Shot 5 action",
+          "camera_movement": "Slow push-in",
+          "on_screen_text": "Could watch this all day",
+          "voiceover": "Could watch this all day"
+        }
+      ],
+      "ai_prompts": "镜头1：手指轻拉粗花呢包金色拉链，拉链声清脆，微距ASMR感。\n\n镜头2：包盖缓缓打开，露出整齐排列的刷具，快速切镜。\n\n镜头3：俯拍47支刷具一支支取出排列，动作缓慢有节奏感。\n\n镜头4：手指轻弹刷毛，柔软弹性，微距细节。\n\n镜头5：所有刷具整齐排列成扇形，慢推近，视觉满足感。"
+    },
+    {
+      "style_name": "holiday-packing",
+      "style_description": "overpacked suitcase with loose brushes -> one compact bag for holiday",
+      "angle": "overpacked suitcase with loose brushes -> one compact bag for holiday",
+      "subtitles": "Holiday packing stress?\nAll brushes in one bag\nFits in the carry-on\nNothing loose in the case\nHoliday ready, sorted",
+      "voiceover": "Holiday packing stress? All brushes fit in one bag, it fits in the carry-on, nothing loose in the case, and you're holiday ready, sorted.",
+      "shots": [
+        {
+          "time": "0.0-2.0s",
+          "shot_type": "Close-up",
+          "action": "Shot 1 action",
+          "camera_movement": "Quick push-in",
+          "on_screen_text": "Holiday packing stress?",
+          "voiceover": "Holiday packing stress?"
+        },
+        {
+          "time": "2.0-4.0s",
+          "shot_type": "Close-up",
+          "action": "Shot 2 action",
+          "camera_movement": "Fast cut",
+          "on_screen_text": "All brushes in one bag",
+          "voiceover": "All brushes in one bag"
+        },
+        {
+          "time": "4.0-6.0s",
+          "shot_type": "Detail shot",
+          "action": "Shot 3 action",
+          "camera_movement": "Top-down slide",
+          "on_screen_text": "Fits in the carry-on",
+          "voiceover": "Fits in the carry-on"
+        },
+        {
+          "time": "6.0-8.0s",
+          "shot_type": "Near shot",
+          "action": "Shot 4 action",
+          "camera_movement": "Handheld",
+          "on_screen_text": "Nothing loose in the case",
+          "voiceover": "Nothing loose in the case"
+        },
+        {
+          "time": "8.0-10.0s",
+          "shot_type": "Hero shot",
+          "action": "Shot 5 action",
+          "camera_movement": "Slow push-in",
+          "on_screen_text": "Holiday ready, sorted",
+          "voiceover": "Holiday ready, sorted"
+        }
+      ],
+      "ai_prompts": "镜头1：英国女生打包行李箱，化妆刷散落在衣服间，近景。\n\n镜头2：47件刷具全部收进粗花呢包，拉链拉上，体积紧凑，快速切镜。\n\n镜头3：粗花呢包放进随身行李，不占空间，俯拍。\n\n镜头4：到达目的地打开包，刷具完好整齐，度假氛围。\n\n镜头5：粗花呢包与护照、墨镜同框，慢推近，度假出行感。"
+    }
+  ]
+}

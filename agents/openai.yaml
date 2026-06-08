@@ -1,0 +1,4 @@
+interface:
+  display_name: "UK TikTok AI Video Scripts"
+  short_description: "Build UK TikTok Shop video script packs."
+  default_prompt: "Use $uk-tiktok-ai-video-script-builder to turn this product image and title into a UK TikTok Shop AI video script package."

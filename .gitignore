@@ -1,0 +1,11 @@
+﻿__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+outputs/
+run-logs/
+references/generated/
+references/packaged/
+references/filtered/
+scripts/temp_script_output.json
